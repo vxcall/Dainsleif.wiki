@@ -1,5 +1,7 @@
 # If the hacks doesn't work even when the hack is on.
 
+Make sure that you've set `-insecure` launch flag on CSGO.
+
 Click Update offsets in the menu bar when you are in game (BOT practice is fine). 
 
 If it still crashes the game, 
